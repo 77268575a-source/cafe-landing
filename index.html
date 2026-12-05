@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>카페 온결</title>
+  <style>
+    /* 1. 초기화 */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --bg: #faf6f0; --text: #3b2e25; --point: #8a5a3b; --card: #fff; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Pretendard", "Malgun Gothic", system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; word-break: keep-all; }
+    a { color: inherit; text-decoration: none; }
+
+    /* 2. 전체 배치 */
+    header { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; padding: 14px 24px; background: rgba(250, 246, 240, .95); }
+    nav { display: flex; gap: 20px; font-size: 14px; }
+    section { max-width: 960px; margin: 0 auto; padding: 80px 24px; text-align: center; scroll-margin-top: 60px; }
+    h2 { margin-bottom: 32px; font-size: 26px; }
+
+    /* 3. 구성 요소 */
+    .logo { font-weight: 700; font-size: 18px; }
+    .hero { max-width: none; padding: 120px 24px; background: linear-gradient(135deg, #e9d8c4, #c9a585); }
+    .hero h1 { font-size: 40px; line-height: 1.35; margin-bottom: 16px; }
+    .button { display: inline-block; margin-top: 28px; padding: 12px 30px; border-radius: 30px; background: var(--point); color: #fff; }
+    .menu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { padding: 32px 20px; border-radius: 16px; background: var(--card); box-shadow: 0 4px 20px rgba(59, 46, 37, .08); }
+    .icon { font-size: 44px; }
+    .price { margin-top: 10px; font-weight: 700; color: var(--point); }
+    footer { padding: 28px 24px; text-align: center; font-size: 13px; background: var(--text); color: var(--bg); }
+
+    /* 4. 모바일 */
+    @media (max-width: 700px) {
+      .menu { grid-template-columns: 1fr; }
+      .hero { padding: 80px 24px; }
+      .hero h1 { font-size: 30px; }
+      section { padding: 56px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#top">☕ 카페 온결</a>
+    <nav>
+      <a href="#about">소개</a>
+      <a href="#menu">메뉴</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>천천히 내린 커피,<br>느긋한 하루</h1>
+      <p>동네 골목의 작고 따뜻한 카페</p>
+      <a class="button" href="#menu">메뉴 보기</a>
+    </section>
+
+    <section id="about">
+      <h2>카페 소개</h2>
+      <p>카페 온결은 주문을 받은 뒤 한 잔씩 정성껏 커피를 내립니다.<br>직접 구운 디저트와 함께 편안한 시간을 보내세요.</p>
+    </section>
+
+    <section id="menu">
+      <h2>대표 메뉴</h2>
+      <div class="menu">
+        <div class="card"><div class="icon">☕</div><h3>핸드드립</h3><p>향이 풍부한 오늘의 원두</p><p class="price">5,500원</p></div>
+        <div class="card"><div class="icon">🥛</div><h3>온결 라떼</h3><p>부드럽고 고소한 시그니처</p><p class="price">6,000원</p></div>
+        <div class="card"><div class="icon">🍰</div><h3>수제 치즈케이크</h3><p>매일 아침 구운 디저트</p><p class="price">6,500원</p></div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <h2>오시는 길</h2>
+      <p>주소: (예시) 서울시 ○○구 ○○길 00</p>
+      <p>영업시간: 매일 10:00 ~ 21:00</p>
+      <p>전화: (예시) 02-000-0000</p>
+    </section>
+  </main>
+
+  <footer>© 2026 카페 온결 · 연습용 가상 카페 페이지입니다.</footer>
+</body>
+</html>
